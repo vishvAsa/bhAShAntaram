@@ -1,0 +1,10 @@
++++
+title = "+Amṛtānubhava"
+unicode_script = "devanagari"
++++
+
+
+<details><summary>Amṛtānubhava - विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+अमृतानुभव; ed. Balkrishna Bhau Joshi; 1924 ([Pramāṇa (`in.vernacular.marathi.jnanesvara.amrtanubhava`)](https://indike.org/pramana/in.vernacular.marathi.jnanesvara.amrtanubhava), Scan of a printed edition hosted by the Internet Archive (archive.org); the ancient text is in the public domain; the edition's own matter (introduction, notes) may be under copyright — shown with attribution).
+</details>
