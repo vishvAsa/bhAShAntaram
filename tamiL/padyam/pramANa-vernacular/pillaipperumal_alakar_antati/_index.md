@@ -1,0 +1,10 @@
++++
+title = "+Aḻakar Antāti"
+unicode_script = "devanagari"
++++
+
+
+<details><summary>Aḻakar Antāti - विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+Project Madurai e-text no. 260: அழகரந்தாதி ([Pramāṇa (`in.vernacular.tamil.late.pillaipperumal.alakar_antati`)](https://indike.org/pramana/in.vernacular.tamil.late.pillaipperumal.alakar_antati), Project Madurai: free distribution permitted provided the header page is kept intact (© Project Madurai; see https://www.projectmadurai.org/) [© Project Madurai, 1998-2021.]).
+</details>

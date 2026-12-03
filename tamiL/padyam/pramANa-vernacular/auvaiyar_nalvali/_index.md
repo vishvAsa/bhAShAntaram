@@ -1,0 +1,10 @@
++++
+title = "+Nalvaḻi"
+unicode_script = "devanagari"
++++
+
+
+<details><summary>Nalvaḻi - विस्तारः (द्रष्टुं नोद्यम्)</summary>
+
+Project Madurai e-text no. 2: ஆத்திசூடி; கொன்றை வேந்தன்; நல்வழி; மூதுரை ([Pramāṇa (`in.vernacular.tamil.niti.auvaiyar.nalvali`)](https://indike.org/pramana/in.vernacular.tamil.niti.auvaiyar.nalvali), Project Madurai: free distribution permitted provided the header page is kept intact (© Project Madurai; see https://www.projectmadurai.org/) [© Project Madurai, 1998-2021.]).
+</details>
