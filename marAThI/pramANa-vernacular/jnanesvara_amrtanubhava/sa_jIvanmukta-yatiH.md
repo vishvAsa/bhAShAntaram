@@ -5,11 +5,15 @@ unicode_script = "devanagari"
 
 > **Source**: `vv-pdfs:AgamaH/vaiShNavaH/jNAneshvara-sampradAyaH/jNAneshvaraH_amRtAnubhavaH_jIvanmukta-yatiH.pdf`
 
-> **TODO: Pending details** — paid-LLM proofreading pending (do not treat as fully proofread).
->
-> - Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
-> - Pending (paid/human): Sanskrit proofread, hyphenation, prakaraṇa splitting, and alignment with Marathi mūla.
-> Remove this block only when the pending pass is completed.
+<details><summary>TODO: Pending</summary>
+
+Paid-LLM proofreading pending (do not treat as fully proofread).
+
+- Done: Google Drive OCR + deterministic cleanup only (unhyphenated; no proofreader stamp).
+- Pending (paid/human): Sanskrit proofread, hyphenation, prakaraṇa splitting, and alignment with Marathi mūla.
+
+Remove this block only when the pending pass is completed.
+</details>
 
 लक्ष्मीवर - दि.
 
